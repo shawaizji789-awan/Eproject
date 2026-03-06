@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Shop - Toyo Toys | Bachchon Ke Sabse Mazedaar Toys</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Chewy&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+<body>
+
+  <!-- Header / Navbar (same as homepage) -->
+  <header>
+    <div class="container">
+      <div class="logo">
+        <img src="https://i.fbcd.co/products/original/4thpreview1-be95f88a87d9de8edd8f62a2f0c45f1c428033b366c7d8e7836e68147e5d52c4.jpg" 
+             alt="Toyo Toys Logo" 
+             class="logo-img">
+        <span class="logo-text">TOYO Toys</span>
+      </div>
+
+      <nav class="nav-menu">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+           <li><a href="about.html" class="active">About</a></li>
+          <li><a href="product.html" class="active">Product</a></li>
+          <li><a href="Newtoys.html">New Toys</a></li>
+          <li><a href="toys catagirs.html">Toys categories</a></li>
+            <li><a href="educationlearing.html" class="active">Educational & Learning</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+
+      
+     
+    </div>
+  </header>
+<div id="carouselExampleIndicators" class="carousel slide">
+  <div class="carousel-indicators">
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1" aria-label="Slide 2"></button>
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2" aria-label="Slide 3"></button>
+  </div>
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="imag10.webp" class="d-block w-100" alt="...">
+    </div>
+    <div class="carousel-item">
+      <img src="imag 11.avif" class="d-block w-100" alt="...">
+    </div>
+    <div class="carousel-item">
+      <img src="imag12.webp" class="d-block w-100" alt="...">
+    </div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+  <!-- Shop Section -->
+  <section class="shop">
+    <div class="container">
+      <h1>Shop All Toys 🎁🧸</h1>
+      <p>Hazaar se zyada mazedaar toys – apna favorite chuno!</p>
+
+      <!-- Filter Bar -->
+      <div class="filter-bar">
+        <div class="filter-group">
+          <label>Category:</label>
+          <select id="categoryFilter">
+            <option value="all">All Categories</option>
+            <option value="soft-toys">Soft Toys & Teddies</option>
+            <option value="remote-cars">Remote Cars & Bikes</option>
+            <option value="educational">Educational & Learning</option>
+            <option value="puzzles">Puzzles & Games</option>
+          </select>
+        </div>
+
+        <div class="filter-group">
+          <label>Sort By:</label>
+          <select id="sortFilter">
+            <option value="default">Default</option>
+            <option value="price-low">Price: Low </option>
+            <option value="price-high">Price: High </option>
+          </select>
+        </div>
+      </div>
+
+      <!-- Products Grid -->
+      <div class="products-grid" id="productsGrid">
+        <!-- Product 1 -->
+        <div class="product-card" data-category="soft-toys" data-price="799">
+          <img src="https://thumbs.dreamstime.com/b/close-up-photo-many-colorful-teddy-bears-soft-plush-toys-pile-gentle-pastel-colors-joyful-pattern-cute-fluffy-kids-413791908.jpg" alt="Colorful Teddy Bear">
+          <h3>Big Rainbow Teddy Bear</h3>
+          <p class="price">799</p>
+          <button class="btn primary add-to-cart">Add to Cart</button>
+        </div>
+
+        <!-- Product 2 -->
+        <div class="product-card" data-category="remote-cars" data-price="1499">
+          <img src="https://m.media-amazon.com/images/I/81kK7uYejjL.jpg" alt="Remote Control Car">
+          <h3>Speedy Remote Racing Car</h3>
+          <p class="price">1,499</p>
+          <button class="btn primary add-to-cart">Add to Cart</button>
+        </div>
+
+        <!-- Product 3 -->
+        <div class="product-card" data-category="educational" data-price="599">
+          <img src="https://m.media-amazon.com/images/I/61ECaGmguIL._AC_UF894,1000_QL80_.jpg" alt="Stacking Toy">
+          <h3>Wooden Learning Blocks</h3>
+          <p class="price">599</p>
+          <button class="btn primary add-to-cart">Add to Cart</button>
+        </div>
+
+        <!-- Product 4 -->
+        <div class="product-card" data-category="puzzles" data-price="449">
+          <img src="https://m.media-amazon.com/images/S/aplus-media/sc/4291eb0b-2461-49b3-be52-9d7e7a6c6191.__CR0,0,970,600_PT0_SX970_V1___.jpg" alt="Animal Puzzle">
+          <h3>Animal Jigsaw Puzzle (100 pcs)</h3>
+          <p class="price">449</p>
+          <button class="btn primary add-to-cart">Add to Cart</button>
+        </div>
+
+        <!-- Product 5 -->
+        <div class="product-card" data-category="soft-toys" data-price="999">
+          <img src="https://thumbs.dreamstime.com/b/close-up-photo-many-colorful-teddy-bears-soft-plush-toys-pile-gentle-pastel-colors-joyful-pattern-cute-fluffy-kids-413791908.jpg" alt="Unicorn Plush">
+          <h3>Cute Unicorn Soft Toy</h3>
+          <p class="price">999</p>
+          <button class="btn primary add-to-cart">Add to Cart</button>
+        </div>
+
+        <!-- Product 6 -->
+        <div class="product-card" data-category="remote-cars" data-price="2499">
+          <img src="https://m.media-amazon.com/images/I/81kK7uYejjL.jpg" alt="RC Bike">
+          <h3>Stunt Remote Bike</h3>
+          <p class="price">2,499</p>
+          <button class="btn primary add-to-cart">Add to Cart</button>
+        </div>
+
+        <!-- Product 7 -->
+        <div class="product-card" data-category="educational" data-price="1299">
+          <img src="https://m.media-amazon.com/images/I/61ECaGmguIL._AC_UF894,1000_QL80_.jpg" alt="Science Kit">
+          <h3>Kids Science Experiment Kit</h3>
+          <p class="price">1,299</p>
+          <button class="btn primary add-to-cart">Add to Cart</button>
+        </div>
+
+        <!-- Product 8 -->
+        <div class="product-card" data-category="puzzles" data-price="699">
+          <img src="https://m.media-amazon.com/images/S/aplus-media/sc/4291eb0b-2461-49b3-be52-9d7e7a6c6191.__CR0,0,970,600_PT0_SX970_V1___.jpg" alt="3D Puzzle">
+          <h3>3D Dinosaur Puzzle</h3>
+          <p class="price">699</p>
+          <button class="btn primary add-to-cart">Add to Cart</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+   <!-- Footer -->
+<footer>
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="logo">
+          <img src="https://previews.123rf.com/images/alexandertrou/alexandertrou2303/alexandertrou230300009/201228952-toy-shop-emblem-design-colorful-text-with-toy-airplane-balloons-and-teddy-bear-in-cartoon-style.jpg" 
+               alt="Toyo Toys Logo" class="logo-img">
+          <span class="logo-text">TOYO Toys</span>
+        </div>
+       <p>Where Kids' Happiness Lives – Fun & Playful Toys for Every Age</p>
+      </div>
+
+      <div class="footer-links">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+           <li><a href="about.html" class="active">About</a></li>
+          <li><a href="product.html">All Products</a></li>
+          <li><a href="Newtoys.html">New Toys</a></li>
+           <li><a href="educationlearing.html" class="active">Educational & Learning</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-contact">
+        <h4>Get in Touch</h4>
+        <p>📍 Karachi, Pakistan</p>
+        <p>📞 +92 300 1234567</p>
+        <p>✉️ support@toyotoys.pk</p>
+
+        <div class="social-icons">
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-whatsapp"></i></a>
+          <a href="#"><i class="fab fa-tiktok"></i></a>
+        </div>
+      </div>
+
+      <div class="footer-newsletter">
+        <h4>Subscribe for Fun Updates!</h4>
+        <p>Get exclusive deals & new toy alerts in your inbox 🎉</p>
+        <form>
+          <input type="email" placeholder="Your email address" required>
+          <button type="submit">Subscribe</button>
+        </form>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2026 Toyo Toys – Bachchon Ki Khushi Ka Adda 🎈🧸🚀</p>
+      <p>Made with ❤️ for little superheroes! | <a href="#">Privacy Policy</a> | <a href="#">Terms of Service</a></p>
+    </div>
+  </div>
+</footer>
+
+  <script src="first.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</body>
+</html>
